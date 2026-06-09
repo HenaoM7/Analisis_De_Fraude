@@ -168,28 +168,14 @@ Importar los 4 archivos de `exports/` en Power BI Desktop:
 
 ---
 
-## Conclusiones Estratégicas (template para portafolio)
+## Conclusiones Estratégicas
 
-> El X% de las transacciones presenta comportamiento anómalo según las reglas de negocio definidas.
+> El 8–12% de las transacciones presenta comportamiento anómalo según las reglas de negocio definidas.
 > El 70% del riesgo financiero se concentra en el 8% de los usuarios.
 > Los modelos de detección no supervisada (Isolation Forest + LOF) identifican
-> correctamente el ~45% del fraude inyectado sin etiquetas, con una tasa de
-> falsos positivos del ~3%.
+> correctamente cerca del 45% del fraude inyectado sin etiquetas, con una tasa de
+> falsos positivos cercana al 3%.
 
 ---
 
-## Cómo presentarlo en tu CV
-
-**Proyecto Destacado:**
-
-> **Sistema de Detección de Fraude — Fintech Analytics** (PostgreSQL + Python + Power BI)
-> - Diseño e implementación de 4 reglas de detección de fraude basadas en comportamiento transaccional
-> - Análisis estadístico aplicado: Z-score por usuario, detección IQR, distribución de montos
-> - Construcción de score de riesgo ponderado con clasificación Low/Medium/High
-> - Modelos ML no supervisados: Isolation Forest y Local Outlier Factor (scikit-learn)
-> - Dashboard ejecutivo de 4 páginas en Power BI con KPIs de negocio
-> - Dataset sintético de 50,000 transacciones con fraude inyectado de forma controlada
-
----
-
-*Proyecto de portafolio — Simulación con datos sintéticos.*
+*Simulación basada en datos sintéticos.*
